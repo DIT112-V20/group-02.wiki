@@ -1,7 +1,7 @@
 Bluetooth features
-### Functional requirements:
+## Functional requirements:
 **FR1:**
 
-### Non-functional requirements:
+## Non-functional requirements:
 **NFR2:**
 
