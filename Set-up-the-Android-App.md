@@ -1,5 +1,4 @@
 Set up the Android App
-SmartCar movement features
 ## Functional requirements:
 **FR1:**
 
