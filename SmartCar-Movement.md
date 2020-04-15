@@ -3,5 +3,5 @@ SmartCar movement features
 **FR1:**
 
 ## Non-functional requirements:
-**NFR2:**
+**NFR1:**
 
