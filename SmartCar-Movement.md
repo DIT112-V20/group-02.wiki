@@ -1,4 +1,4 @@
-Different movment commands of the car
+Different movement types of the car.
 ## Functional requirements:
 **FR1:**
 
