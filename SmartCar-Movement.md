@@ -1,4 +1,4 @@
-SmartCar movement features
+Different movment commands of the car
 ## Functional requirements:
 **FR1:**
 
