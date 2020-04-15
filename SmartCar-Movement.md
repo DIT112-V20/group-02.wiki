@@ -1,7 +1,10 @@
-Different movement types of the car.
 ## Functional requirements:
-**FR1:**
+**FR1:** The car shall be drived manually.
+
+**FR:** The car shall have an auto drive mode.
 
 ## Non-functional requirements:
-**NFR1:**
+**NFR1:** The car shall be able to move at any direction.
+
+**NFR2:** The car shall be able to move in different speeds.
 
