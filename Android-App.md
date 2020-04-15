@@ -6,7 +6,7 @@
 ## Non-functional requirements:
 **NFR1:** The Android app shall be secure and not risk any security breaches.
 
-**NFR3:** The Android app shall be easy to setup and use.
+**NFR2:** The Android app shall be easy to setup and use.
 
 
 
