@@ -1,6 +1,6 @@
 ### Welcome to the **group-02** wiki page!
 
-The [**Team**](https://github.com/DIT112-V20/group-02#developers).
+**[The Team](https://github.com/DIT112-V20/group-02#developers)**.
 
 **[About](https://github.com/DIT112-V20/group-02/wiki/About)** the project.
 
