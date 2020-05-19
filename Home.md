@@ -2,6 +2,8 @@
 
 The [**Team**](https://github.com/DIT112-V20/group-02#developers).
 
-**[Information](https://github.com/DIT112-V20/group-02#group-02-)** about the project.
+**[About](https://github.com/DIT112-V20/group-02/wiki/About)** the project.
 
 **[Project Milestones](https://github.com/DIT112-V20/group-02/milestones)** page.
+
+**[Project Requirements](https://github.com/DIT112-V20/group-02/wiki/Project-Requirements)**
