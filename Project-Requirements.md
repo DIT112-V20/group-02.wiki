@@ -1,52 +1,51 @@
 ## WIP
 
-# APP
+# Mobile Application:
 ## Functional requirements:
-**FR1:** The Android app shall connect to the car.
-
-**FR2:** The android app shall be used to command the car.
+1. The app shall connect to the car.
+1. The app shall be used to command the car.
+1. The app shall be able to send and receive commands from the car.
+1. The app shall interpret information from the car into user-friendly feedback.
 
 ## Non-functional requirements:
-**NFR1:** The Android app shall be secure and not risk any security breaches.
+1. The app shall secure user information and not risk potential information breaches.
+1. The app shall be easy to setup and start using.
+1. The app shall send and receive information to the car using Bluetooth.
+1. The app shall be easy to understand for hard of sight users.
+1. The app shall provide physical, auditory, and/or visual feedback when receiving information from the car.
+1. The app shall be simple to navigate.
 
-**NFR2:** The Android app shall be easy to setup and use.
+# SmartCar:
+## Regarding Bluetooth
+### Functional requirements:
+1. The car shall connect to a device via Bluetooth.
+1. The car shall send and receive commands via Bluetooth.
 
-**NFR3:** The Android app shall listen to voice commands if needed.
+### Non-functional requirements:
+1. The car shall be able to connect to any device compatible with the application and Bluetooth.
+1. The car shall be able to travel at least 5 meters ahead of the user while maintaining a Bluetooth connection.
+1. The car shall send information to the app depending on its current state.
+1. The car shall respond quickly and accordingly when receiving a command.
 
+## Regarding obstacle avoidance
+### Functional requirements:
+1. The car shall detect obstacles.
+1. The car shall navigate around obstacles.
+1. The car shall maintain a distance from obstacles.
 
-# CAR
-## Functional requirements:
-**FR1:** The user shall connect to the car by Bluetooth.
+### Non-functional requirements:
+1. The car shall stop at least three centimeters (3cm) from upcoming obstacles.
+1. The car shall notify the user via the app in a timely manner.
+1. The car shall navigate obstacles in a non-random fashion.
 
-**FR2:** The user shall command the car by Bluetooth.
+## SmartCar movement
+### Functional requirements:
+1. The car shall be driven manually or automatically.
+1. The car shall be able to switch between manual and automatic driving.
+1. Both driving modes shall use [obstacle avoidance](https://github.com/DIT112-V20/group-02/wiki/Project-Requirements/_edit#regarding-obstacle-avoidance).
 
-## Non-functional requirements:
-**NFR1:** The user can connect by a phone or computer using Bluetooth.
-
-**NFR2:** The user can be 5 meters away from the car with a Bluetooth connection.
-
-
--- Obstacle avoidance
-## Functional requirements:
-**FR1:** The car shall detect obstacles and stop before making contact. 
-
-**FR2:** The car shall drive around the obstacle if needed.
-
-## Non-functional requirements:
-**NFR1:** The car shall stop 3 cm or more from the obstacle.
-
-**NFR2:** The car shall notify the user in a timely matter using sound.
-
-
--- Automated movement
-## Functional requirements:
-**FR1:** The car shall be drived manually.
-
-**FR2:** The car shall have an auto drive mode.
-
-## Non-functional requirements:
-**NFR1:** The car shall be able to move at any direction.
-
-**NFR2:** The car shall be able to move in different speeds.
-
-
+### Non-functional requirements:
+1. The car shall be able to move in any direction.
+1. The car shall be able to vary in speeds.
+1. The car shall be able to switch between manual and automatic driving at the push of a button.
+1. The car shall behave in a predictable manner.
