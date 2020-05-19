@@ -1,5 +1,5 @@
 ## The Seeing-eye Car Application
-![](https://photos.google.com/u/3/photo/AF1QipP3H6-phyv0C2mze3nEhu4mkC5cQLmU0T9uINTS)  ![](https://imgur.com/a/3ouJYpS)
+![](https://photos.app.goo.gl/Fm8hCo1k5ENMAZLq5)  ![](https://imgur.com/a/3ouJYpS)
 
 ## How to use the app in 3 easy steps
 1. Start by being near the seeing-eye car.
