@@ -1,13 +1,17 @@
 ## WIP
 
-# Mobile Application:
-## Functional requirements:
-1. The app shall connect to the car.
+# Mobile Application: 
+Traceability links: <sup>[1](https://github.com/DIT112-V20/group-02/pull/25)</sup>, <sup>[2](https://github.com/DIT112-V20/group-02/pull/34)</sup>, <sup>[3](https://github.com/DIT112-V20/group-02/pull/39)</sup>, <sup>[4](https://github.com/DIT112-V20/group-02/pull/47)</sup>, <sup>[5](https://github.com/DIT112-V20/group-02/pull/49)</sup>, <sup>[6](https://github.com/DIT112-V20/group-02/pull/51)</sup>
+***
+
+## Functional requirements: 
+1. The app shall connect to the car. 
 1. The app shall be used to command the car.
 1. The app shall be able to send and receive commands from the car.
 1. The app shall interpret information from the car into user-friendly feedback.
+1. The app shall have a "help" section.
 
-## Non-functional requirements:
+## Non-functional requirements: <sup>[]()</sup>
 1. The app shall secure user information and not risk potential information breaches.
 1. The app shall be easy to setup and start using.
 1. The app shall send and receive information to the car using Bluetooth.
@@ -17,6 +21,9 @@
 
 # SmartCar:
 ## Regarding Bluetooth
+Traceability links: <sup>[1](https://github.com/DIT112-V20/group-02/pull/8)</sup>, <sup>[2](https://github.com/DIT112-V20/group-02/pull/16)</sup>, <sup>[3](https://github.com/DIT112-V20/group-02/pull/25/files)</sup>, <sup>[4](https://github.com/DIT112-V20/group-02/pull/7/files)</sup> 
+***
+
 ### Functional requirements:
 1. The car shall connect to a device via Bluetooth.
 1. The car shall send and receive commands via Bluetooth.
@@ -28,6 +35,9 @@
 1. The car shall respond quickly and accordingly when receiving a command.
 
 ## Regarding obstacle avoidance
+Traceability links: <sup>[1](https://github.com/DIT112-V20/group-02/pull/6)</sup>, <sup>[2](https://github.com/DIT112-V20/group-02/pull/20)</sup>, <sup>[3](https://github.com/DIT112-V20/group-02/pull/30)</sup>, <sup>[4](https://github.com/DIT112-V20/group-02/pull/40)</sup>, <sup>[5](https://github.com/DIT112-V20/group-02/pull/50)</sup>
+***
+
 ### Functional requirements:
 1. The car shall detect obstacles.
 1. The car shall navigate around obstacles.
@@ -39,6 +49,9 @@
 1. The car shall navigate obstacles in a non-random fashion.
 
 ## SmartCar movement
+Traceability links: <sup>[1](https://github.com/DIT112-V20/group-02/pull/7)</sup>, <sup>[2](https://github.com/DIT112-V20/group-02/pull/25)</sup>, <sup>[3](https://github.com/DIT112-V20/group-02/pull/30)</sup>
+***
+
 ### Functional requirements:
 1. The car shall be driven manually or automatically.
 1. The car shall be able to switch between manual and automatic driving.
