@@ -1,5 +1,3 @@
-## WIP
-
 # Mobile Application: 
 Traceability links: <sup>[1](https://github.com/DIT112-V20/group-02/pull/25)</sup>, <sup>[2](https://github.com/DIT112-V20/group-02/pull/34)</sup>, <sup>[3](https://github.com/DIT112-V20/group-02/pull/39)</sup>, <sup>[4](https://github.com/DIT112-V20/group-02/pull/47)</sup>, <sup>[5](https://github.com/DIT112-V20/group-02/pull/49)</sup>, <sup>[6](https://github.com/DIT112-V20/group-02/pull/51)</sup>
 ***
@@ -55,7 +53,7 @@ Traceability links: <sup>[1](https://github.com/DIT112-V20/group-02/pull/7)</sup
 ### Functional requirements:
 1. The car shall be driven manually or automatically.
 1. The car shall be able to switch between manual and automatic driving.
-1. Both driving modes shall use [obstacle avoidance](https://github.com/DIT112-V20/group-02/wiki/Project-Requirements/_edit#regarding-obstacle-avoidance).
+1. Both driving modes shall use [obstacle avoidance](https://github.com/DIT112-V20/group-02/wiki/Project-Requirements#regarding-obstacle-avoidance).
 
 ### Non-functional requirements:
 1. The car shall be able to move in any direction.
