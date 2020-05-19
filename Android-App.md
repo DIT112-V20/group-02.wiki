@@ -12,5 +12,6 @@ You can click the **help** button at the bottom of the main page.
 ![](https://lh3.googleusercontent.com/tVWC7XYc7gw-wStON64RWZDz_COq6GuIA1GaFHhWrjbgQfZvuC55OoGRubIDtMI44pJ4ZRlYkhqBd_9ZMvBX1ef0-WWgM9NRbOwnnb1SG9vYokfo-RoQuX9EVeWP37vLkjssoUqtfaCkzhPsibaQijrbIJ8biH4-AOl1KOGOx-BaVTLpEXDjdBCu4w5z7coxdrhi1rLDZan3tGiKajWt6VrdzTJmYojWcMDqu-gOtPf2MnDKYb-bPxnXEGgefKJ6zrsm-vC9Nm6uFyxpfTuU2HEmy7g395fNRCeF0VeuEwY0Onx8X_XaK9TwzEjak8iioXsHh7ZVFvrr95IAASNbWYvygiq7RCNhStX0szJ4UjguS9mm3ZVfSOuOIVKVb5WKs8C9YHv2ULPEK7nIPUDlxGyUJkIifeY0O5qNohBFaBKZYvYaPmGyQDdqPR7bIxnT_Szmg6kXgtRM8AhaN80E2V6T0Akm7bB0et-1trD0rCudBs_MlA6yKTXEAaOdzlGRRG16sCFvP73JxbV-7Fhr1oPLwmyg4F3Q7ssH-ENtGcV_Y_AcxQup1pNalGRYpo1nBd332n9oi7O0k7gFhOXOPsVUyc-O4K5i1_VIzDhoZehivoP6BISLymGWmdPMKm6Q-m-mKXBW31LgdCgJGHnzzidobQmbzmG7_C-YGDYZywhmT5MsujxfG0xCN2ZE=w290-h509-no?authuser=3)
 
 
+***
 
 For any encountered issues visit the [**Issues page**](https://github.com/DIT112-V20/group-02/issues).
