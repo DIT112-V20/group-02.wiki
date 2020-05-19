@@ -24,6 +24,8 @@
 **NFR1:** The user can connect by a phone or computer using Bluetooth.
 
 **NFR2:** The user can be 5 meters away from the car with a Bluetooth connection.
+
+
 -- Obstacle avoidance
 ## Functional requirements:
 **FR1:** The car shall detect obstacles and stop before making contact. 
@@ -34,4 +36,17 @@
 **NFR1:** The car shall stop 3 cm or more from the obstacle.
 
 **NFR2:** The car shall notify the user in a timely matter using sound.
+
+
+-- Automated movement
+## Functional requirements:
+**FR1:** The car shall be drived manually.
+
+**FR2:** The car shall have an auto drive mode.
+
+## Non-functional requirements:
+**NFR1:** The car shall be able to move at any direction.
+
+**NFR2:** The car shall be able to move in different speeds.
+
 
