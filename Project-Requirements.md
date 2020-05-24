@@ -46,7 +46,7 @@ Traceability links: <sup>[1](https://github.com/DIT112-V20/group-02/pull/6)</sup
 1. The car shall notify the user via the app in a timely manner.
 1. The car shall navigate obstacles in a non-random fashion.
 
-## SmartCar movement
+## Regarding SmartCar movement
 Traceability links: <sup>[1](https://github.com/DIT112-V20/group-02/pull/7)</sup>, <sup>[2](https://github.com/DIT112-V20/group-02/pull/25)</sup>, <sup>[3](https://github.com/DIT112-V20/group-02/pull/30)</sup>
 ***
 
