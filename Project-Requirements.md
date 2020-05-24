@@ -1,5 +1,5 @@
 # Mobile Application: 
-Traceability links: <sup>[1](https://github.com/DIT112-V20/group-02/pull/25)</sup>, <sup>[2](https://github.com/DIT112-V20/group-02/pull/34)</sup>, <sup>[3](https://github.com/DIT112-V20/group-02/pull/39)</sup>, <sup>[4](https://github.com/DIT112-V20/group-02/pull/47)</sup>, <sup>[5](https://github.com/DIT112-V20/group-02/pull/49)</sup>, <sup>[6](https://github.com/DIT112-V20/group-02/pull/51)</sup>, <sup>[7](https://github.com/DIT112-V20/group-02/pull/52)</sup>
+Traceability links: <sup>[1](https://github.com/DIT112-V20/group-02/pull/25)</sup>, <sup>[2](https://github.com/DIT112-V20/group-02/pull/34)</sup>, <sup>[3](https://github.com/DIT112-V20/group-02/pull/39)</sup>, <sup>[4](https://github.com/DIT112-V20/group-02/pull/47)</sup>, <sup>[5](https://github.com/DIT112-V20/group-02/pull/49)</sup>, <sup>[6](https://github.com/DIT112-V20/group-02/pull/51)</sup>, <sup>[7](https://github.com/DIT112-V20/group-02/pull/52)</sup>, <sup>[8](https://github.com/DIT112-V20/group-02/pull/53)</sup>
 ***
 
 ## Functional requirements: 
@@ -19,7 +19,7 @@ Traceability links: <sup>[1](https://github.com/DIT112-V20/group-02/pull/25)</su
 
 # SmartCar:
 ## Regarding Bluetooth
-Traceability links: <sup>[1](https://github.com/DIT112-V20/group-02/pull/8)</sup>, <sup>[2](https://github.com/DIT112-V20/group-02/pull/16)</sup>, <sup>[3](https://github.com/DIT112-V20/group-02/pull/25/files)</sup>, <sup>[4](https://github.com/DIT112-V20/group-02/pull/7/files)</sup> 
+Traceability links: <sup>[1](https://github.com/DIT112-V20/group-02/pull/8)</sup>, <sup>[2](https://github.com/DIT112-V20/group-02/pull/16)</sup>, <sup>[3](https://github.com/DIT112-V20/group-02/pull/25/files)</sup>, <sup>[4](https://github.com/DIT112-V20/group-02/pull/7/files)</sup>, <sup>[4](https://github.com/DIT112-V20/group-02/pull/53/files)</sup>
 ***
 
 ### Functional requirements:
