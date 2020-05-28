@@ -6,4 +6,4 @@
 
 **[Project Milestones](https://github.com/DIT112-V20/group-02/milestones)** page.
 
-**[Project Requirements](https://github.com/DIT112-V20/group-02/wiki/Project-Requirements)**
+**[Project Features and Requirements](https://github.com/DIT112-V20/group-02/wiki/Project-Requirements)**
