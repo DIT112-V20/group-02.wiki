@@ -39,7 +39,7 @@ In order to have a reliable communication method that could work wherever the us
 ## Regarding obstacle avoidance
 Traceability links: <sup>[1](https://github.com/DIT112-V20/group-02/pull/6)</sup>, <sup>[2](https://github.com/DIT112-V20/group-02/pull/20)</sup>, <sup>[3](https://github.com/DIT112-V20/group-02/pull/30)</sup>, <sup>[4](https://github.com/DIT112-V20/group-02/pull/40)</sup>, <sup>[5](https://github.com/DIT112-V20/group-02/pull/50)</sup>
 
-Since the car will have self-driving capabilities it should have a feature to detect approaching obstacles and navigate them appropriately. This feature will guide the car around obstacles as well as the user via audio messages from the [mobile app](www.google.se).
+Since the car will have self-driving capabilities it should have a feature to detect approaching obstacles and navigate them appropriately. This feature will guide the car around obstacles as well as the user via audio messages from the [mobile app](https://github.com/DIT112-V20/group-02/wiki/Project-Features-and-Requirements#mobile-application). The car should be able to measure the distance between itself and obstacles in front and to the sides and navigate accordingly.
 ***
 
 ### Functional requirements:
@@ -54,6 +54,8 @@ Since the car will have self-driving capabilities it should have a feature to de
 
 ## Regarding SmartCar movement
 Traceability links: <sup>[1](https://github.com/DIT112-V20/group-02/pull/7)</sup>, <sup>[2](https://github.com/DIT112-V20/group-02/pull/25)</sup>, <sup>[3](https://github.com/DIT112-V20/group-02/pull/30)</sup>
+
+The car should be able to be controlled fully by the user but also able to control itself. Even while in manual mode the car checks its distance to nearby obstacles so that it does not drive into anything. It should be responsive when receiving commands via the mobile app.
 ***
 
 ### Functional requirements:
