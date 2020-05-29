@@ -1,5 +1,7 @@
 # Mobile Application: 
 Traceability links: <sup>[1](https://github.com/DIT112-V20/group-02/pull/25)</sup>, <sup>[2](https://github.com/DIT112-V20/group-02/pull/34)</sup>, <sup>[3](https://github.com/DIT112-V20/group-02/pull/39)</sup>, <sup>[4](https://github.com/DIT112-V20/group-02/pull/47)</sup>, <sup>[5](https://github.com/DIT112-V20/group-02/pull/49)</sup>, <sup>[6](https://github.com/DIT112-V20/group-02/pull/51)</sup>, <sup>[7](https://github.com/DIT112-V20/group-02/pull/52)</sup>, <sup>[8](https://github.com/DIT112-V20/group-02/pull/53)</sup>
+
+We wanted a feature that allowed the user to control the car without needing to have it plugged into a computer to receive inputs. By developing an accompanying mobile app we will be able to control the car remotely via Bluetooth. The goal for this feature is to allow the user of the app full control of the car as well as the ability to switch between manual and automatic driving modes.
 ***
 
 ## Functional requirements: 
@@ -20,6 +22,8 @@ Traceability links: <sup>[1](https://github.com/DIT112-V20/group-02/pull/25)</su
 # SmartCar:
 ## Regarding Bluetooth
 Traceability links: <sup>[1](https://github.com/DIT112-V20/group-02/pull/8)</sup>, <sup>[2](https://github.com/DIT112-V20/group-02/pull/16)</sup>, <sup>[3](https://github.com/DIT112-V20/group-02/pull/25/files)</sup>, <sup>[4](https://github.com/DIT112-V20/group-02/pull/7/files)</sup>, <sup>[4](https://github.com/DIT112-V20/group-02/pull/53/files)</sup>
+
+In order to have a reliable communication method that could work wherever the user and car are, we need to implement Bluetooth connectivity. Through this we need to be able to send and receive commands to and from the car and handle them accordingly. The commands sent to the car should be responsive and likewise the commands received from the car should be translated into an understandable message for the user.
 ***
 
 ### Functional requirements:
@@ -34,6 +38,8 @@ Traceability links: <sup>[1](https://github.com/DIT112-V20/group-02/pull/8)</sup
 
 ## Regarding obstacle avoidance
 Traceability links: <sup>[1](https://github.com/DIT112-V20/group-02/pull/6)</sup>, <sup>[2](https://github.com/DIT112-V20/group-02/pull/20)</sup>, <sup>[3](https://github.com/DIT112-V20/group-02/pull/30)</sup>, <sup>[4](https://github.com/DIT112-V20/group-02/pull/40)</sup>, <sup>[5](https://github.com/DIT112-V20/group-02/pull/50)</sup>
+
+Since the car will have self-driving capabilities it should have a feature to detect approaching obstacles and navigate them appropriately. This feature will guide the car around obstacles as well as the user via audio messages from the [mobile app](www.google.se).
 ***
 
 ### Functional requirements:
